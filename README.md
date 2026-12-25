@@ -2,7 +2,7 @@
 
 A release tracker for a music and film studio. Every release in one place, from first idea to publish day.
 
-**Live demo:** add your Vercel link here
+**Live demo:** https://release-room1.vercel.app/
 
 ## Features
 - Overview with release counts and a countdown to the next release
